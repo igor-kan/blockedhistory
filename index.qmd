@@ -1,0 +1,35 @@
+---
+title: "Blocked History"
+subtitle: "History, one block at a time"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Blocked History
+### History, one block at a time
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Blocked History](https://blockedhistory.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+Blocked History explores history as we know it, one block at a time, examining how each moment fits into the larger timeline and how past and present look from a four-dimensional perspective.
+
+## What you will find
+
+- Timeline thinking
+- Turning points
+- Historical method
+- Four-dimensional perspective
+- Present-day echoes

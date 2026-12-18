@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "History, one block at a time"
+description: "Blocked History explores history as we know it, one block at a time, examining how each moment fits into the larger timeline and how past and present look from a four-dimensional perspective."
+author: "Igor Kan"
+date: "2025-08-06"
+categories: ["Blocked History"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**Blocked History** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://blockedhistory.substack.com).
+:::
+
+## About Blocked History
+
+Blocked History explores history as we know it, one block at a time, examining how each moment fits into the larger timeline and how past and present look from a four-dimensional perspective.
+
+## Planned themes
+
+- Timeline thinking
+- Turning points
+- Historical method
+- Four-dimensional perspective
+- Present-day echoes
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2025-08-06
